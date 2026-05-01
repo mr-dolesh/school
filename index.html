@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>School Academic Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>School Academic Dashboard</h1>
+        <p>Student Points & Performance System</p>
+    </header>
+
+    <!-- Dashboard -->
+    <div class="dashboard">
+
+        <!-- Student Info -->
+        <div class="card">
+            <h2>Student Information</h2>
+            <p><strong>Name:</strong> <span id="studentName">Sumit</span></p>
+            <p><strong>Class:</strong> <span id="studentClass">10</span></p>
+            <p><strong>Roll No:</strong> <span id="rollNo">23</span></p>
+        </div>
+
+        <!-- Points System -->
+        <div class="card">
+            <h2>Academic Points</h2>
+            <p>Total Points</p>
+            <h1 id="points">0</h1>
+
+            <button onclick="addPoints(10)">+10 Quiz</button>
+            <button onclick="addPoints(20)">+20 Assignment</button>
+            <button onclick="addPoints(30)">+30 Exam</button>
+        </div>
+
+        <!-- Performance -->
+        <div class="card">
+            <h2>Performance Level</h2>
+            <h1 id="level">Beginner</h1>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
